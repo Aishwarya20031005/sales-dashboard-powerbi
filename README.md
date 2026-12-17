@@ -5,7 +5,7 @@ I built this Sales Dashboard using Excel for data cleaning and Power BI for visu
 Data has 30 orders from Jan - Feb 2026.
 
 ## Dashboard
-![Sales Dashboard](dashboard.png)
+![Sales Dashboard](Dashboard.png.png)
 
 ## 💡 Key Insights
 - **Total Sales:** ₹10,00,000+ (1M)
