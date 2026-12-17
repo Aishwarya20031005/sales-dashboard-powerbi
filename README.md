@@ -7,7 +7,7 @@ Data has 30 orders from Jan - Feb 2026.
 ## Dashboard
 ![Sales Dashboard](Dashboard.png.png)
 
-## 💡 Key Insights
+## Key Insights
 - **Total Sales:** ₹10,00,000+ (1M)
 - **Top Category:** Electronics - 58% of total sales (₹5.8 Lakhs)
 - **2nd Category:** Furniture - 36% of total sales
